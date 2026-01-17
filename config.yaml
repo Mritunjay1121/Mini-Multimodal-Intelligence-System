@@ -1,0 +1,25 @@
+
+models:
+  clip_model: "openai/clip-vit-base-patch32"
+  temperature_scaling: 1.5  # For confidence calibration
+
+# Quality Thresholds
+thresholds:
+  blur_threshold: 100.0
+  brightness_min: 50.0
+  brightness_max: 200.0
+  contrast_threshold: 40.0
+  edge_variance_threshold: 30.0
+
+# LLM Settings
+llm:
+  provider: "openai"
+  model: "gpt-4"
+  temperature: 0.7
+  max_tokens: 1500
+  num_samples: 3  # For self-consistency sampling
+
+# Caching
+cache:
+  enable: true
+  cache_dir: "./cache"
